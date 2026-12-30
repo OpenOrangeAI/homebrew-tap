@@ -1,9 +1,9 @@
 class Openorange < Formula
   desc "OpenOrange CLI (oo) for AI agents, Sunports, VMs, models, and billing"
   homepage "https://openorange.ai"
-  url "https://github.com/OpenOrangeAI/openorange/releases/download/v1.126.92/oo"
-  version "1.126.92"
-  sha256 "4afafd3f5f472b6a5ddc8bacac407d8c069364779fea363d1182a0c964661a59"
+  url "https://github.com/OpenOrangeAI/openorange/releases/download/v1.126.93/oo"
+  version "1.126.93"
+  sha256 "02f08a7458a026b232404c1b2fdfc1455c7781833c6bfca27abb7cd10cb03d8c"
   license :cannot_represent
 
   depends_on "python@3.13"
